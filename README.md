@@ -72,8 +72,6 @@ Length included as a separate control model.
 | Mean cosine similarity | `[x.xxx]` |
 | Pairs in disagreement zone | `[n]` |
 
-![disagreement zone](figures/disagreement_zone.png)
-![coefficients](figures/coefficients.png)
 
 **Qualitative observations.** `[Read five disagreement-zone pairs by hand and describe
 what actually differs. This paragraph is the most valuable part of the repository —
