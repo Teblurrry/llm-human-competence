@@ -90,9 +90,6 @@ performs at chance. The permutation p-value is at the floor attainable with 500
 permutations; it should be read as "no shuffled run matched this," not as a precise
 estimate.
 
-![disagreement zone](figures/disagreement_zone.png)
-![coefficients](figures/coefficients.png)
-
 **Standardised coefficients** (positive → LLM, negative → human; fitted on the full
 sample for interpretation, not for performance estimation):
 
