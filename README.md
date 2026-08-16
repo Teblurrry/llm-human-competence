@@ -111,13 +111,6 @@ And **human answers hedge more, not less**: practitioners write "it depends," "u
 declarative. Human answers also use longer and more variable sentences, consistent with
 the model's preference for enumerated fragments.
 
-**Qualitative observations.** `[TODO — open results/disagreement_pairs.csv, take the five
-pairs with highest separability, find those question_ids in data/pairs.csv, and read both
-answers side by side. Write 4–6 sentences on what actually differs: does the human answer
-reference a specific incident, name a tool or version, admit a limit, or refuse part of
-the question? Does the LLM cover more ground but commit to less? This paragraph is the
-most valuable part of the repository.]`
-
 ## Limitations
 
 - N = 107. Effect sizes are unstable at this scale and the coefficient ranking should be
