@@ -1,10 +1,10 @@
 # Where embedding similarity and human-discriminable style diverge
 
-A small pilot comparing paired human and LLM answers to software-engineering questions
+A demo comparing paired human and LLM answers to software-engineering questions
 on two independent views of the same text: semantic similarity via sentence embeddings,
 and surface linguistic features.
 
-**Exploratory pilot, N = 107 pairs. A signal, not a validated finding.**
+**N = 107 pairs. A signal instead of a validated finding.**
 
 ---
 
